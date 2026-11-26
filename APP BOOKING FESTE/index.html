@@ -169,6 +169,9 @@
         Calcola il preventivo in 30 secondi, richiedi la disponibilità e blocca la tua data speciale!
       </p>
       <div class="mt-3 flex flex-wrap items-center justify-center gap-2">
+        <button type="button" onclick="openVisitaModal()" class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold px-4 py-1.5 rounded-full border border-amber-300 shadow-lg flex items-center gap-1.5 transition active:scale-95">
+          <span>📅 Prenota Visita Area Gratuita</span>
+        </button>
         <button type="button" onclick="openPhotoGallery(0)" class="bg-black/40 hover:bg-black/60 active:scale-95 text-white text-xs font-bold px-3.5 py-1.5 rounded-full border border-white/30 backdrop-blur-md shadow-lg flex items-center gap-1.5 transition">
           <span>📸 Guarda le 7 Foto della Location</span>
         </button>
@@ -205,32 +208,55 @@
          ============================================== -->
     <section class="screen active" id="screen-0">
 
-      <!-- BANNER "È LA TUA PRIMA VOLTA? PRENOTA VISITA AREA" -->
-      <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 rounded-3xl p-5 text-white mb-6 shadow-lg shadow-orange-500/20 relative overflow-hidden">
+      <!-- BANNER "PRENOTA VISITA AREA GUIDATA" (VALORIZZATO AL MASSIMO) -->
+      <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 rounded-3xl p-5 sm:p-6 text-white mb-6 shadow-xl shadow-orange-500/25 relative overflow-hidden border-2 border-white/30">
         <div class="relative z-10">
-          <div class="inline-flex items-center gap-1.5 bg-white/20 backdrop-blur-md px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider mb-2 border border-white/30">
-            <span>✨</span> Novità per i Genitori
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="inline-flex items-center gap-1.5 bg-white/25 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider border border-white/40">
+              <span>⭐</span> Il Modo Migliore per Scegliere
+            </div>
+            <span class="bg-emerald-400 text-slate-950 font-extrabold text-[10px] px-2.5 py-0.5 rounded-full shadow">
+              100% Gratuito & Senza Impegno
+            </span>
           </div>
-          <h3 class="font-display font-extrabold text-lg sm:text-xl leading-tight mb-1">
-            È la tua prima volta a Paradiso Party?
+          <h3 class="font-display font-extrabold text-xl sm:text-2xl leading-tight mb-2">
+            Vuoi visitare l'Area Feste dal vivo?
           </h3>
-          <p class="text-xs text-white/95 leading-relaxed mb-3.5">
-            Vieni a vedere la nostra splendida struttura dal vivo senza alcun impegno. Ti mostreremo gli spazi interni, il parco e risponderemo a ogni tua domanda!
+          <p class="text-xs sm:text-sm text-white/95 leading-relaxed mb-4 max-w-lg">
+            Vieni a trovarci senza alcun impegno! Ti accoglieremo a <strong>Paradiso Party</strong> per mostrarti di persona il porticato, gli spazi interni e l'immenso parco verde, e risponderemo a ogni tua domanda per organizzare una festa perfetta.
           </p>
-          <button type="button" onclick="openVisitaModal()" class="w-full sm:w-auto bg-white hover:bg-amber-50 active:scale-95 text-slate-900 font-extrabold text-xs px-4 py-3 rounded-2xl shadow-md flex items-center justify-center gap-2 transition">
-            <span>📅 Prenota un Appuntamento per Visitare l'Area &rarr;</span>
-          </button>
+          <div class="flex flex-col sm:flex-row items-center gap-3">
+            <button type="button" onclick="openVisitaModal()" class="w-full sm:w-auto bg-white hover:bg-amber-50 active:scale-95 text-slate-900 font-extrabold text-xs px-5 py-3.5 rounded-2xl shadow-lg flex items-center justify-center gap-2 transition">
+              <span>📅 Fissa un Appuntamento per la Visita &rarr;</span>
+            </button>
+            <span class="text-[11px] text-white/90 font-medium">✨ Diana e Stefano ti aspettano a braccia aperte!</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- AVVISO UFFICIALE: LISTINI & TARIFFE RISERVATE -->
+      <div class="bg-blue-50/90 border border-blue-200/90 rounded-2xl p-4 mb-5 custom-shadow text-left">
+        <div class="flex items-start gap-2.5">
+          <span class="text-xl shrink-0">📩</span>
+          <div>
+            <h4 class="font-display font-extrabold text-xs text-slate-900 uppercase tracking-wider mb-1">
+              Listini & Tariffe Riservate
+            </h4>
+            <p class="text-xs text-slate-700 leading-relaxed">
+              Le informazioni dettagliate e il listino prezzi riservato saranno inviate in risposta al pacchetto personalizzato richiesto tramite la seguente app. In questo modo riceverai una proposta su misura per la tua data e per le tue esigenze!
+            </p>
+          </div>
         </div>
       </div>
 
       <div class="text-center mb-5">
         <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900">Scegli la Tua Variante</h2>
-        <p class="text-xs text-slate-500">Seleziona l'esperienza perfetta per il festeggiato</p>
+        <p class="text-xs text-slate-500">Seleziona l'esperienza desiderata e richiedi il preventivo personalizzato</p>
       </div>
 
       <div class="space-y-5 mb-6">
 
-        <!-- 0. SOLO NOLEGGIO STRUTTURA (PRIMA TIPOLOGIA - 400 €) -->
+        <!-- 0. SOLO NOLEGGIO STRUTTURA (PRIMA TIPOLOGIA) -->
         <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
              id="card-noleggio" onclick="selectFormat('noleggio')">
           <!-- Foto Copertina Reale -->
@@ -242,8 +268,8 @@
             <div class="absolute top-3 right-3 bg-blue-600 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow">
               Festa Base
             </div>
-            <div class="absolute bottom-3 right-3 bg-blue-600 text-white px-3.5 py-1 rounded-2xl text-base font-extrabold shadow-lg">
-              400 €
+            <div class="absolute bottom-3 right-3 bg-amber-500 text-slate-950 px-3 py-1 rounded-2xl text-xs font-extrabold shadow-lg border border-amber-300 flex items-center gap-1">
+              <span>📩</span> Tariffa Riservata
             </div>
             <button type="button" onclick="event.stopPropagation(); openPhotoGallery(0);" class="absolute bottom-3 left-3 bg-slate-900/80 hover:bg-slate-900 text-white text-[11px] font-bold px-3 py-1 rounded-xl backdrop-blur-md flex items-center gap-1.5 shadow transition">
               <span>📸</span> 7 Foto Spazi
@@ -255,7 +281,7 @@
               <span class="text-xs text-blue-600 font-bold bg-blue-50 px-2 py-0.5 rounded-full border border-blue-200">Spazio in Esclusiva</span>
             </div>
             <p class="text-xs text-slate-600 mb-3.5 leading-relaxed">
-              Noleggio in esclusiva dell'intera area per la tua festa: sala interna riscaldata/climatizzata, grande porticato coperto, ampio parco verde recintato, tavoli e panche per il buffet, frigo e pulizia finale base inclusa. Massima libertà di portare il proprio rinfresco e animazione!
+              Noleggio in esclusiva dell'intera area per la tua festa: spazioso porticato coperto, accogliente sala interna per buffet e taglio torta, ampio parco verde recintato, tavoli e panche per il buffet, frigo e pulizia finale base inclusa. Massima libertà di portare il proprio rinfresco e animazione!
             </p>
             
             <!-- Mini Galleria Anteprime Cliccabili -->
@@ -285,7 +311,7 @@
 
             <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-700 mb-4">
               <span class="bg-blue-50 text-blue-900 px-2.5 py-1 rounded-lg font-bold">🌳 Parco Verde Esclusivo</span>
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🏠 Sala Interna + Porticato</span>
+              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🏠 Porticato Coperto & Sala</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🧊 Frigo & Tavoli Buffet</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🧹 Pulizie Base Incluse</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">⏱️ 4 Ore Riservate</span>
@@ -293,12 +319,12 @@
 
             <!-- Bottone Seleziona Pacchetto -->
             <button type="button" onclick="event.stopPropagation(); selectFormatAndContinue('noleggio')" class="w-full py-3.5 px-4 rounded-2xl bg-blue-600 hover:bg-blue-700 active:scale-95 text-white font-extrabold text-xs shadow-md shadow-blue-500/25 flex items-center justify-center gap-2 transition">
-              <span>Scegli Questo Pacchetto (400 €) &rarr;</span>
+              <span>Configura Questo Pacchetto &rarr;</span>
             </button>
           </div>
         </div>
 
-        <!-- 1. FESTA CON GIRO CON PONY (NUOVA - 550 €) -->
+        <!-- 1. FESTA CON GIRO CON PONY -->
         <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
              id="card-pony" onclick="selectFormat('pony')">
           <!-- Foto Copertina Pony -->
@@ -310,8 +336,8 @@
             <div class="absolute top-3 right-3 bg-amber-500 text-slate-900 text-[10px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow">
               Esperienza Natura
             </div>
-            <div class="absolute bottom-3 right-3 bg-amber-500 text-slate-900 px-3.5 py-1 rounded-2xl text-base font-extrabold shadow-lg">
-              550 €
+            <div class="absolute bottom-3 right-3 bg-amber-500 text-slate-950 px-3 py-1 rounded-2xl text-xs font-extrabold shadow-lg border border-amber-300 flex items-center gap-1">
+              <span>📩</span> Tariffa Riservata
             </div>
           </div>
           <div class="p-5">
@@ -332,12 +358,12 @@
 
             <!-- Bottone Seleziona Pacchetto -->
             <button type="button" onclick="event.stopPropagation(); selectFormatAndContinue('pony')" class="w-full py-3.5 px-4 rounded-2xl bg-amber-500 hover:bg-amber-600 active:scale-95 text-slate-900 font-extrabold text-xs shadow-md shadow-amber-500/25 flex items-center justify-center gap-2 transition">
-              <span>Scegli Questo Pacchetto (550 €) &rarr;</span>
+              <span>Configura Questo Pacchetto &rarr;</span>
             </button>
           </div>
         </div>
 
-        <!-- 2. FESTA CALCIO (600 €) -->
+        <!-- 2. FESTA CALCIO -->
         <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
              id="card-calcetto" onclick="selectFormat('calcetto')">
           <!-- Foto Copertina Calcio -->
@@ -347,8 +373,8 @@
             <div class="absolute top-3 left-3 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-extrabold text-emerald-800 shadow flex items-center gap-1.5">
               <span>⚽ Target 6 – 10 Anni</span>
             </div>
-            <div class="absolute bottom-3 right-3 bg-emerald-600 text-white px-3.5 py-1 rounded-2xl text-base font-extrabold shadow-lg z-10">
-              600 €
+            <div class="absolute bottom-3 right-3 bg-amber-500 text-slate-950 px-3 py-1 rounded-2xl text-xs font-extrabold shadow-lg border border-amber-300 flex items-center gap-1 z-10">
+              <span>📩</span> Tariffa Riservata
             </div>
           </div>
           <div class="p-5">
@@ -368,12 +394,12 @@
 
             <!-- Bottone Seleziona Pacchetto -->
             <button type="button" onclick="event.stopPropagation(); selectFormatAndContinue('calcetto')" class="w-full py-3.5 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-extrabold text-xs shadow-md shadow-emerald-600/25 flex items-center justify-center gap-2 transition">
-              <span>Scegli Questo Pacchetto (600 €) &rarr;</span>
+              <span>Configura Questo Pacchetto &rarr;</span>
             </button>
           </div>
         </div>
 
-        <!-- 3. FLUO DISCO (570 €) -->
+        <!-- 3. FLUO DISCO PARTY -->
         <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
              id="card-fluo" onclick="selectFormat('fluo')">
           <!-- Foto Copertina Fluo -->
@@ -383,8 +409,8 @@
             <div class="absolute top-3 left-3 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-extrabold text-purple-800 shadow flex items-center gap-1.5">
               <span>🌈 Target 7 – 11 Anni</span>
             </div>
-            <div class="absolute bottom-3 right-3 bg-purple-600 text-white px-3.5 py-1 rounded-2xl text-base font-extrabold shadow-lg z-10">
-              570 €
+            <div class="absolute bottom-3 right-3 bg-amber-500 text-slate-950 px-3 py-1 rounded-2xl text-xs font-extrabold shadow-lg border border-amber-300 flex items-center gap-1 z-10">
+              <span>📩</span> Tariffa Riservata
             </div>
           </div>
           <div class="p-5">
@@ -404,25 +430,12 @@
 
             <!-- Bottone Seleziona Pacchetto -->
             <button type="button" onclick="event.stopPropagation(); selectFormatAndContinue('fluo')" class="w-full py-3.5 px-4 rounded-2xl bg-purple-600 hover:bg-purple-700 active:scale-95 text-white font-extrabold text-xs shadow-md shadow-purple-600/25 flex items-center justify-center gap-2 transition">
-              <span>Scegli Questo Pacchetto (570 €) &rarr;</span>
-            </button>
-          </div>
-        </div>
-            <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-700 mb-4">
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">💡 Allestimento LED UV Wood</span>
-              <span class="bg-purple-100 text-purple-900 px-2.5 py-1 rounded-lg font-bold">✨ Kit Gadget Fluo</span>
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🎮 Glow Games & Ballo</span>
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🕒 3 ore animate</span>
-            </div>
-
-            <!-- Bottone Seleziona Pacchetto -->
-            <button type="button" onclick="event.stopPropagation(); selectFormatAndContinue('fluo')" class="w-full py-3.5 px-4 rounded-2xl bg-purple-600 hover:bg-purple-700 active:scale-95 text-white font-extrabold text-xs shadow-md shadow-purple-600/25 flex items-center justify-center gap-2 transition">
-              <span>Scegli Questo Pacchetto (570 €) &rarr;</span>
+              <span>Configura Questo Pacchetto &rarr;</span>
             </button>
           </div>
         </div>
 
-        <!-- 4. BABY AREA (600 €) -->
+        <!-- 4. BABY AREA -->
         <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
              id="card-baby" onclick="selectFormat('baby')">
           <!-- Foto Copertina Baby Area -->
@@ -431,8 +444,8 @@
             <div class="absolute top-3 left-3 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-extrabold text-orange-800 shadow">
               🧸 Target 1 – 5 Anni
             </div>
-            <div class="absolute bottom-3 right-3 bg-orange-600 text-white px-3.5 py-1 rounded-2xl text-base font-extrabold shadow-lg">
-              600 €
+            <div class="absolute bottom-3 right-3 bg-amber-500 text-slate-950 px-3 py-1 rounded-2xl text-xs font-extrabold shadow-lg border border-amber-300 flex items-center gap-1">
+              <span>📩</span> Tariffa Riservata
             </div>
           </div>
           <div class="p-5">
@@ -452,10 +465,106 @@
 
             <!-- Bottone Seleziona Pacchetto -->
             <button type="button" onclick="event.stopPropagation(); selectFormatAndContinue('baby')" class="w-full py-3.5 px-4 rounded-2xl bg-orange-600 hover:bg-orange-700 active:scale-95 text-white font-extrabold text-xs shadow-md shadow-orange-600/25 flex items-center justify-center gap-2 transition">
-              <span>Scegli Questo Pacchetto (600 €) &rarr;</span>
+              <span>Configura Questo Pacchetto &rarr;</span>
             </button>
           </div>
         </div>
+
+      </div>
+
+      <!-- ==============================================
+           SEZIONE INFORMATIVA: OCCASIONI SPECIALI & EVENTI (PUNTO 3)
+           ============================================== -->
+      <div class="bg-white rounded-3xl p-6 border-2 border-slate-200 mb-6 custom-shadow relative overflow-hidden">
+        <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-100">
+          <div>
+            <div class="inline-flex items-center gap-1.5 bg-amber-100 text-amber-900 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider mb-1">
+              <span>✨</span> Non Solo Compleanni Bambini
+            </div>
+            <h3 class="font-display font-extrabold text-lg sm:text-xl text-slate-900">Uno Spazio per Ogni Tua Occasione</h3>
+            <p class="text-xs text-slate-500">Paradiso Party è la location ideale in esclusiva per tutti i tuoi momenti conviviali</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left">
+          
+          <!-- 1. Comunioni -->
+          <div class="p-3.5 rounded-2xl bg-slate-50 hover:bg-sky-50/50 border border-slate-200/80 transition flex items-start gap-3">
+            <span class="text-2xl p-2 bg-white rounded-xl shadow-sm shrink-0">🕊️</span>
+            <div>
+              <h4 class="font-bold text-xs text-slate-900 mb-0.5">Feste per Prime Comunioni & Cresime</h4>
+              <p class="text-[11px] text-slate-600 leading-relaxed">
+                Un ambiente intimo e accogliente nel verde per festeggiare con parenti e amici, con grande porticato coperto per il buffet e parco giochi per i ragazzi.
+              </p>
+            </div>
+          </div>
+
+          <!-- 2. Promesse di Matrimonio -->
+          <div class="p-3.5 rounded-2xl bg-slate-50 hover:bg-rose-50/50 border border-slate-200/80 transition flex items-start gap-3">
+            <span class="text-2xl p-2 bg-white rounded-xl shadow-sm shrink-0">💍</span>
+            <div>
+              <h4 class="font-bold text-xs text-slate-900 mb-0.5">Promesse di Matrimonio & Fidanzamenti</h4>
+              <p class="text-[11px] text-slate-600 leading-relaxed">
+                Cornice riservata e suggestiva all'aperto per brindisi romantici, aperitivi al tramonto, allestimenti raffinati e musica in totale esclusiva.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3. Anniversari -->
+          <div class="p-3.5 rounded-2xl bg-slate-50 hover:bg-amber-50/50 border border-slate-200/80 transition flex items-start gap-3">
+            <span class="text-2xl p-2 bg-white rounded-xl shadow-sm shrink-0">🥂</span>
+            <div>
+              <h4 class="font-bold text-xs text-slate-900 mb-0.5">Anniversari & Nozze d'Argento/Oro</h4>
+              <p class="text-[11px] text-slate-600 leading-relaxed">
+                Celebra i traguardi più preziosi della tua famiglia in un'atmosfera serena e calorosa, circondato dall'affetto di chi ami senza intrusioni di estranei.
+              </p>
+            </div>
+          </div>
+
+          <!-- 4. Compleanni & Ricorrenze per ogni età -->
+          <div class="p-3.5 rounded-2xl bg-slate-50 hover:bg-purple-50/50 border border-slate-200/80 transition flex items-start gap-3">
+            <span class="text-2xl p-2 bg-white rounded-xl shadow-sm shrink-0">🎂</span>
+            <div>
+              <h4 class="font-bold text-xs text-slate-900 mb-0.5">Compleanni Adulti & Ricorrenze Speciali</h4>
+              <p class="text-[11px] text-slate-600 leading-relaxed">
+                Diciottesimi, 30, 40, 50 anni e feste a tema: tutta la libertà di musica, catering e festeggiamenti in una location tutta per te.
+              </p>
+            </div>
+          </div>
+
+          <!-- 5. Pizze tra Amici -->
+          <div class="p-3.5 rounded-2xl bg-slate-50 hover:bg-emerald-50/50 border border-slate-200/80 transition flex items-start gap-3">
+            <span class="text-2xl p-2 bg-white rounded-xl shadow-sm shrink-0">🍕</span>
+            <div>
+              <h4 class="font-bold text-xs text-slate-900 mb-0.5">Pizze & Serate tra Amici</h4>
+              <p class="text-[11px] text-slate-600 leading-relaxed">
+                Voglia di una pizza in compagnia senza l'ansia del ristorante affollato? Tavolate all'aperto sotto le stelle con i bambini liberi di giocare nel parco chiuso.
+              </p>
+            </div>
+          </div>
+
+          <!-- 6. Incontri di Gruppo & Associazioni -->
+          <div class="p-3.5 rounded-2xl bg-slate-50 hover:bg-blue-50/50 border border-slate-200/80 transition flex items-start gap-3">
+            <span class="text-2xl p-2 bg-white rounded-xl shadow-sm shrink-0">👥</span>
+            <div>
+              <h4 class="font-bold text-xs text-slate-900 mb-0.5">Feste di Gruppo & Incontri di Classe</h4>
+              <p class="text-[11px] text-slate-600 leading-relaxed">
+                Feste di fine anno per classi e scuole, ritrovi di associazioni, squadre sportive e raduni conviviali con ampi spazi per grandi gruppi.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <p class="text-[11px] text-slate-500 text-center sm:text-left">
+            💡 <em>Hai un'occasione speciale da organizzare? Ti aiutiamo a studiare la soluzione perfetta!</em>
+          </p>
+          <a href="https://wa.me/393386846195?text=Ciao%20Diana!%20Vorrei%20informazioni%20per%20organizzare%20un%20evento%20speciale%20a%20Paradiso%20Party%20(Comunione%20/%20Promessa%20/%20Gruppo)..." target="_blank" class="w-full sm:w-auto py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-extrabold text-xs rounded-xl shadow transition flex items-center justify-center gap-1.5 shrink-0">
+            <span>💬 Chiedi Info per il Tuo Evento su WhatsApp &rarr;</span>
+          </a>
+        </div>
+      </div>
 
       </div>
 
@@ -514,20 +623,44 @@
         <p class="text-xs text-slate-500" id="selected-format-indicator">Format selezionato</p>
       </div>
 
-      <!-- 0. DATI DEL GENITORE (MAMMA / PAPÀ) -->
+      <!-- 0. DATI DEL GENITORE (MAMMA / PAPÀ) CON OPZIONE ANONIMATO -->
       <div class="bg-white rounded-2xl p-5 border border-slate-200 mb-4 custom-shadow">
-        <label class="block text-xs font-bold text-slate-800 uppercase tracking-wider mb-2">👩‍👦 I Tuoi Recapiti (Genitore)</label>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <div class="flex items-center justify-between mb-2">
+          <label class="block text-xs font-bold text-slate-800 uppercase tracking-wider">👩‍👦 I Tuoi Recapiti (Genitore)</label>
+          <span class="text-[10px] text-slate-500 font-semibold" id="recapitiBadge">Dati Riservati</span>
+        </div>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="parentDataFields">
           <div>
-            <label class="block text-[11px] font-semibold text-slate-600 mb-1">Nome e Cognome *</label>
+            <label class="block text-[11px] font-semibold text-slate-600 mb-1" id="parentNameLabel">Nome e Cognome *</label>
             <input type="text" class="w-full p-3 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" id="parentName" placeholder="Es. Mamma Elena o Papà Marco">
           </div>
           <div>
-            <label class="block text-[11px] font-semibold text-slate-600 mb-1">Numero di Cellulare *</label>
+            <label class="block text-[11px] font-semibold text-slate-600 mb-1">Numero di Cellulare (WhatsApp) *</label>
             <input type="tel" class="w-full p-3 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" id="parentPhone" placeholder="Es. 338 1234567">
           </div>
         </div>
-        <p class="text-[10px] text-slate-400 mt-2">⏱️ Ti risponderemo a questo numero su WhatsApp entro 48 ore per confermare la disponibilità.</p>
+
+        <!-- OPZIONE ANONIMATO & MASSIMA DISCREZIONE (PUNTO 1) -->
+        <div class="mt-3.5 pt-3 border-t border-slate-100 flex items-start justify-between gap-3 bg-slate-50/70 p-3 rounded-xl border border-slate-200/60">
+          <div class="flex items-start gap-2.5">
+            <span class="text-xl">🕶️</span>
+            <div>
+              <div class="text-xs font-bold text-slate-900 flex items-center gap-1.5">
+                <span>Richiedi in forma Anonima / Riservata</span>
+                <span class="text-[9px] bg-slate-200 text-slate-700 px-1.5 py-0.5 rounded font-bold">Privacy Top</span>
+              </div>
+              <p class="text-[11px] text-slate-500 leading-relaxed mt-0.5">
+                Preferisci non registrare i tuoi dati personali? Attiva questa opzione: riceverai la disponibilità e il listino direttamente su WhatsApp senza alcuna profilazione nei registri.
+              </p>
+            </div>
+          </div>
+          <label class="switch shrink-0 mt-0.5">
+            <input type="checkbox" id="anonimoToggle" onchange="toggleAnonimoMode()">
+            <span class="slider"></span>
+          </label>
+        </div>
+        <p class="text-[10px] text-slate-400 mt-2">⏱️ Ti risponderemo a questo numero su WhatsApp entro 48 ore per confermare la disponibilità e inviare il listino.</p>
       </div>
 
       <!-- 1. FESTEGGIATO -->
@@ -639,7 +772,7 @@
           <div>
             <div class="text-xs font-bold text-slate-900">🥐 Opzione Golosa: Brioche & Bibite</div>
             <div class="text-[11px] text-slate-500">Briochine fresche assortite e bibite per tutti</div>
-            <div class="text-xs font-extrabold text-blue-600 mt-0.5">+5 € a bambino</div>
+            <div class="text-xs font-bold text-sky-600 mt-0.5">Disponibile su richiesta (incluso nel preventivo)</div>
           </div>
           <label class="switch">
             <input type="checkbox" id="extraBrioche" onchange="calculateTotal()">
@@ -652,7 +785,7 @@
           <div>
             <div class="text-xs font-bold text-slate-900">🍕 Buffet Salato Artigianale</div>
             <div class="text-[11px] text-slate-500">Pizzette sfoglia, rustici caldi e tramezzini</div>
-            <div class="text-xs font-extrabold text-blue-600 mt-0.5">+5 € a bambino</div>
+            <div class="text-xs font-bold text-sky-600 mt-0.5">Disponibile su richiesta (incluso nel preventivo)</div>
           </div>
           <label class="switch">
             <input type="checkbox" id="extraSalato" onchange="calculateTotal()">
@@ -665,7 +798,7 @@
           <div>
             <div class="text-xs font-bold text-slate-900">📸 Servizio Fotografico & Video</div>
             <div class="text-[11px] text-slate-500">Fotografo dedicato per l'intera festa</div>
-            <div class="text-xs font-extrabold text-blue-600 mt-0.5">+80 € a forfait</div>
+            <div class="text-xs font-bold text-sky-600 mt-0.5">Disponibile su richiesta (incluso nel preventivo)</div>
           </div>
           <label class="switch">
             <input type="checkbox" id="extraFoto" onchange="calculateTotal()">
@@ -774,15 +907,22 @@
       <div class="bg-slate-900 text-white rounded-3xl p-6 mb-5 custom-shadow border-2 border-slate-800">
         <div class="flex justify-between items-center mb-2">
           <span class="text-xs uppercase tracking-wider font-bold text-sky-400" id="sum-format-title">Format Festa</span>
-          <span class="text-[10px] bg-sky-500/20 text-sky-300 font-bold px-2 py-0.5 rounded-full">Richiesta Preventivo</span>
+          <span class="text-[10px] bg-amber-500/20 text-amber-300 font-bold px-2.5 py-0.5 rounded-full border border-amber-400/30">Richiesta Preventivo</span>
         </div>
 
-        <div class="font-display font-extrabold text-4xl text-sky-400 my-1" id="sum-total-price">
-          400 €
+        <div class="flex items-center gap-2.5 my-2">
+          <span class="text-2xl">📩</span>
+          <div>
+            <div class="font-display font-extrabold text-2xl sm:text-3xl text-sky-300" id="sum-total-price">
+              Listino Prezzi Riservato
+            </div>
+            <div class="text-[11px] text-amber-300 font-bold uppercase tracking-wider">
+              Offerta Personalizzata Inviata su Misura
+            </div>
+          </div>
         </div>
-        <div class="text-xs text-slate-400 mb-4 pb-4 border-b border-slate-800 flex items-center justify-between">
-          <span>Prezzo chiaro trasparente</span>
-          <span class="text-amber-300 font-semibold text-[11px]">Prezzi al netto di IVA (Art. 9)</span>
+        <div class="text-xs text-slate-300 mb-4 pb-4 border-b border-slate-800 leading-relaxed">
+          Le informazioni sui prezzi e il listino dettagliato saranno inviati in risposta al pacchetto personalizzato richiesto tramite la seguente app.
         </div>
 
         <div class="space-y-2.5 text-xs text-slate-300">
@@ -1058,7 +1198,7 @@
 
       <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-left mb-4 text-xs space-y-2">
         <div class="flex justify-between">
-          <span class="text-slate-500">Preventivo stimato:</span>
+          <span class="text-slate-500">Listino & Offerta:</span>
           <span class="font-extrabold text-slate-900" id="directModalPrice">—</span>
         </div>
         <div class="flex justify-between">
@@ -1153,12 +1293,12 @@
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">🎈 Format a cui saresti interessato (opzionale):</label>
           <select id="visitaFormat" class="w-full p-2.5 border rounded-xl text-xs font-semibold bg-white focus:ring-2 focus:ring-orange-500 focus:outline-none">
-            <option value="Non ho ancora deciso, vorrei prima vedere">Non ho ancora deciso, vorrei prima vedere</option>
-            <option value="Solo Noleggio Struttura (400€)">Solo Noleggio Struttura (400€)</option>
-            <option value="Festa Giro con Pony (550€)">Festa Giro con Pony (550€)</option>
-            <option value="Festa Calcetto con Gonfiabile (600€)">Festa Calcetto con Gonfiabile (600€)</option>
-            <option value="Festa Fluo Disco Party (570€)">Festa Fluo Disco Party (570€)</option>
-            <option value="Festa Baby Area Soft (350€)">Festa Baby Area Soft (350€)</option>
+            <option value="Non ho ancora deciso, vorrei prima vedere">Non ho ancora deciso, vorrei prima vedere gli spazi</option>
+            <option value="Solo Noleggio Struttura">🏡 Solo Noleggio Struttura</option>
+            <option value="Festa con Giro con Pony">🐴 Festa con Giro con Pony</option>
+            <option value="Festa Calcio">⚽ Festa Calcio (Campo + Arena Panna Cage)</option>
+            <option value="Festa Fluo Disco Party">🌈 Festa Fluo Disco Party</option>
+            <option value="Festa Baby Area Soft">🧸 Festa Baby Area Soft (con Gonfiabile Nemo)</option>
           </select>
         </div>
       </div>
@@ -1612,7 +1752,7 @@
       { src: 'foto/5F4A5129.jpg', title: 'Porticato e Tavoli Buffet', caption: 'Tavoli e panche pronti per il rinfresco, protetti in ogni stagione' },
       { src: 'foto/5F4A5131.jpg', title: 'Area Festeggiamenti & Giochi', caption: 'Spazio confortevole e pulito per il taglio torta e i giochi di gruppo' },
       { src: 'foto/5F4A5133.jpg', title: 'Tavoli Buffet Allestiti', caption: 'Piano d\'appoggio spazioso per dolci, salati, bibite e regali' },
-      { src: 'foto/5F4A5137.jpg', title: 'Sala Interna Riscaldata/Climatizzata', caption: 'Spazio coperto e confortevole per festeggiare in qualsiasi condizione meteo' },
+      { src: 'foto/5F4A5137.jpg', title: 'Sala Feste Interna & Porticato Coperto', caption: 'Spazio coperto e confortevole per allestire il buffet e festeggiare in tranquillità' },
       { src: 'foto/5J7B1238.jpg', title: 'Ingresso & Spazio Verde', caption: 'Accesso comodo e riservato con verde curato e massima privacy' }
     ];
     let curGalleryIdx = 0;
@@ -1953,7 +2093,7 @@
 
       const indicator = document.getElementById('selected-format-indicator');
       if (indicator) {
-        indicator.textContent = `${f.name} (${f.basePrice} €) • ${f.target}`;
+        indicator.textContent = `${f.name} • ${f.target}`;
       }
 
       const btnScreen0 = document.getElementById('btn-screen0-continue');
@@ -1990,7 +2130,10 @@
       if (document.getElementById('extraFoto').checked) extras += 80;
 
       const total = base + extras;
-      document.getElementById('sum-total-price').textContent = total + ' €';
+      const priceEl = document.getElementById('sum-total-price');
+      if (priceEl) {
+        priceEl.textContent = 'Listino Riservato su Misura';
+      }
       return total;
     }
 
@@ -2048,10 +2191,40 @@
       }
     }
 
+    // ==========================================
+    // GESTIONE MODALITÀ ANONIMA / RISERVATA (PUNTO 1)
+    // ==========================================
+    function toggleAnonimoMode() {
+      const isAnon = document.getElementById('anonimoToggle')?.checked;
+      const nameInput = document.getElementById('parentName');
+      const nameLabel = document.getElementById('parentNameLabel');
+      const recapitiBadge = document.getElementById('recapitiBadge');
+      if (isAnon) {
+        if (!nameInput.value || nameInput.value.trim() === '') {
+          nameInput.value = 'Genitore (Richiesta Riservata)';
+        }
+        if (nameLabel) nameLabel.textContent = 'Nome di Riferimento (o di Fantasia)';
+        if (recapitiBadge) {
+          recapitiBadge.textContent = '🕶️ Modalità Anonima Attiva';
+          recapitiBadge.className = 'text-[10px] font-bold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full';
+        }
+      } else {
+        if (nameInput.value === 'Genitore (Richiesta Riservata)') {
+          nameInput.value = '';
+        }
+        if (nameLabel) nameLabel.textContent = 'Nome e Cognome *';
+        if (recapitiBadge) {
+          recapitiBadge.textContent = 'Dati Riservati';
+          recapitiBadge.className = 'text-[10px] text-slate-500 font-semibold';
+        }
+      }
+    }
+
     function updateSummaryView() {
       const f = FORMATS[APP_STATE.format];
-      const total = calculateTotal();
-      const parentName = document.getElementById('parentName')?.value.trim() || '';
+      const isAnon = document.getElementById('anonimoToggle')?.checked;
+      const rawParentName = document.getElementById('parentName')?.value.trim() || '';
+      const parentName = isAnon ? (rawParentName || 'Genitore (Modalità Riservata)') : rawParentName;
       const parentPhone = document.getElementById('parentPhone')?.value.trim() || '';
       const kidName = document.getElementById('kidName').value.trim() || 'Da comunicare';
       const kidAge = document.getElementById('kidAge').value;
@@ -2070,9 +2243,9 @@
       document.getElementById('sum-consenso').textContent = APP_STATE.consensoFotoVideo ? 'Concesso ✅' : 'Non concesso ❌';
 
       const extras = [];
-      if (document.getElementById('extraBrioche').checked) extras.push('Brioche & Bibite (+5€/b)');
-      if (document.getElementById('extraSalato').checked) extras.push('Buffet Salato (+5€/b)');
-      if (document.getElementById('extraFoto').checked) extras.push('Fotografo (+80€)');
+      if (document.getElementById('extraBrioche').checked) extras.push('Brioche & Bibite');
+      if (document.getElementById('extraSalato').checked) extras.push('Buffet Salato');
+      if (document.getElementById('extraFoto').checked) extras.push('Fotografo & Video');
 
       const extraRow = document.getElementById('sum-extras-row');
       if (extras.length > 0) {
@@ -2102,19 +2275,27 @@
     // ==========================================
     function sendWhatsApp() {
       const f = FORMATS[APP_STATE.format];
-      const total = calculateTotal();
-      const parentName = document.getElementById('parentName')?.value.trim() || '';
+      const isAnon = document.getElementById('anonimoToggle')?.checked;
+      const rawParentName = document.getElementById('parentName')?.value.trim() || '';
+      const parentName = isAnon ? (rawParentName || 'Genitore (Modalità Riservata / Anonima)') : rawParentName;
       const parentPhone = document.getElementById('parentPhone')?.value.trim() || '';
       const kidName = document.getElementById('kidName').value.trim() || 'Da concordare';
       const kidAge = document.getElementById('kidAge').value;
       const notes = document.getElementById('partyNotes').value.trim();
       const consensoStr = APP_STATE.consensoFotoVideo ? 'Autorizzato ✅' : 'Non autorizzato ❌';
 
-      if (!parentName || !parentPhone) {
-        alert("Per favore inserisci il tuo Nome e il tuo Numero di Cellulare per ricevere la conferma entro 48 ore!");
+      if (!isAnon && (!parentName || !parentPhone)) {
+        alert("Per favore inserisci il tuo Nome e il tuo Numero di Cellulare per ricevere la conferma del listino entro 48 ore!");
         goToStep(1);
         const pField = !parentName ? document.getElementById('parentName') : document.getElementById('parentPhone');
         pField?.focus();
+        return;
+      }
+
+      if (isAnon && !parentPhone) {
+        alert("Anche in modalità anonima, ti chiediamo il numero di cellulare per poterti rispondere su WhatsApp con il listino riservato!");
+        goToStep(1);
+        document.getElementById('parentPhone')?.focus();
         return;
       }
 
@@ -2147,37 +2328,40 @@
       if (document.getElementById('convGonfiabili').checked) convs.push('🏰 Noleggio Maxi Gonfiabili');
       if (document.getElementById('convTorta').checked) convs.push('🎂 Torta di Compleanno');
 
-      let msg = `*RICHIESTA PREVENTIVO & DISPONIBILITÀ FESTA*\n`;
+      let msg = `*RICHIESTA PREVENTIVO & LISTINO RISERVATO*\n`;
       msg += `*Paradiso Party • Area Feste*\n\n`;
+      if (isAnon) {
+        msg += `🕶️ *Modalità Richiesta:* Riservata / Anonima (Nessuna profilazione)\n`;
+      }
       msg += `👩‍👦 *Genitore Richiedente:* ${parentName}\n`;
-      msg += `📞 *Cellulare:* ${parentPhone}\n`;
-      msg += `📦 *Pacchetto Scelto:* ${f.name}\n`;
+      msg += `📞 *Recapito WhatsApp:* ${parentPhone}\n`;
+      msg += `📦 *Pacchetto d'Interesse:* ${f.name}\n`;
       msg += `🎂 *Festeggiato:* ${kidName}${kidAge ? ' (' + kidAge + ' anni)' : ''}\n`;
       msg += `📅 *Data Desiderata:* ${dateFormatted}\n`;
       msg += `🕐 *Turno Richiesto:* ${APP_STATE.slotText}\n`;
       msg += `👦 *N° Bambini:* ${APP_STATE.kids}\n`;
       msg += `📸 *Consenso Foto/Video Staff:* ${consensoStr}\n`;
-      if (extras.length > 0) msg += `🛒 *Opzioni extra:* ${extras.join(', ')}\n`;
+      if (extras.length > 0) msg += `🛒 *Opzioni extra desiderate:* ${extras.join(', ')}\n`;
       if (convs.length > 0) msg += `🤝 *Listini Convenzionati Richiesti:* ${convs.join(', ')}\n`;
-      if (notes) msg += `📝 *Note & allergie:* ${notes}\n`;
-      msg += `\n💰 *PREVENTIVO STIMATO: ${total} €* (+ IVA)\n`;
+      if (notes) msg += `📝 *Note & preferenze:* ${notes}\n\n`;
+      msg += `📩 *RICHIESTA: Invio Listino Prezzi Riservato e Verifica Disponibilità*\n`;
       msg += `📜 *Regolamento Feste:* Letto e Accettato ✅\n`;
-      msg += `🔒 *Privacy & Trattamento Dati:* Accettato ex GDPR ✅\n\n`;
-      msg += `Buongiorno Diana! Ho configurato la mia festa sull'App di Paradiso Party. Vorrei verificare la disponibilità per questa data ed eventualmente ricevere i listini dei fornitori convenzionati selezionati. Ho letto e accetto il regolamento e l'informativa privacy. Attendo vostro riscontro entro 48 ore al numero ${parentPhone}. Grazie mille!`;
+      msg += `🔒 *Privacy & Trattamento Dati:* Presa Visione ✅\n\n`;
+      msg += `Buongiorno Diana e Stefano! Ho configurato la mia festa sull'App di Paradiso Party. Vorrei verificare la disponibilità per questa data e ricevere il vostro listino prezzi riservato per il pacchetto selezionato ed eventuali convenzioni. Attendo vostro riscontro al numero ${parentPhone}. Grazie mille!`;
 
-      // Salva la richiesta nel Registro interno dell'App
+      // Salva la richiesta nel Registro interno dell'App (se non anonimo o come anonimo)
       try {
         const bookings = JSON.parse(localStorage.getItem('paradiso_party_bookings') || '[]');
         bookings.push({
           timestamp: new Date().toISOString(),
-          parentName,
-          parentPhone,
+          parentName: isAnon ? 'Genitore (Anonimo)' : parentName,
+          parentPhone: isAnon ? 'Riservato' : parentPhone,
           kidName: `${kidName} ${kidAge ? '(' + kidAge + ' anni)' : ''}`,
           format: f.name,
           date: dateFormatted,
           slot: APP_STATE.slotText,
           kids: APP_STATE.kids,
-          total: total,
+          total: 'Listino Riservato',
           notes: notes,
           consensoFoto: APP_STATE.consensoFotoVideo,
           regolamentoAccettato: true,
@@ -2195,16 +2379,24 @@
     // ==========================================
     function sendDirectRequest() {
       const f = FORMATS[APP_STATE.format];
-      const total = calculateTotal();
-      const parentName = document.getElementById('parentName')?.value.trim() || '';
+      const isAnon = document.getElementById('anonimoToggle')?.checked;
+      const rawParentName = document.getElementById('parentName')?.value.trim() || '';
+      const parentName = isAnon ? (rawParentName || 'Genitore (Modalità Riservata / Anonima)') : rawParentName;
       const parentPhone = document.getElementById('parentPhone')?.value.trim() || '';
       const kidName = document.getElementById('kidName').value.trim() || 'Da concordare';
 
-      if (!parentName || !parentPhone) {
-        alert("Per favore inserisci il tuo Nome e il tuo Numero di Cellulare per ricevere la conferma entro 48 ore!");
+      if (!isAnon && (!parentName || !parentPhone)) {
+        alert("Per favore inserisci il tuo Nome e il tuo Numero di Cellulare per ricevere la conferma del listino entro 48 ore!");
         goToStep(1);
         const pField = !parentName ? document.getElementById('parentName') : document.getElementById('parentPhone');
         pField?.focus();
+        return;
+      }
+
+      if (isAnon && !parentPhone) {
+        alert("Anche in modalità anonima, ti chiediamo il numero di cellulare per poterti rispondere su WhatsApp con il listino riservato!");
+        goToStep(1);
+        document.getElementById('parentPhone')?.focus();
         return;
       }
 
@@ -2247,14 +2439,14 @@
         // 1. Invio tramite FormSubmit su iframe nascosto
         const fSub = document.getElementById('form_subject');
         if (fSub) {
-          fSub.value = `🎈 Nuova Richiesta Festa Paradiso Party - ${parentName} (${total} €)`;
+          fSub.value = `🎈 Nuova Richiesta Listino Paradiso Party - ${parentName}`;
           document.getElementById('form_parent').value = parentName;
           document.getElementById('form_phone').value = parentPhone;
           document.getElementById('form_format').value = f.name;
           document.getElementById('form_kid').value = kidFull;
           document.getElementById('form_date').value = `${dateFormatted} (${APP_STATE.slotText})`;
           document.getElementById('form_kids').value = `${APP_STATE.kids} bambini`;
-          document.getElementById('form_total').value = `${total} € (+ IVA)`;
+          document.getElementById('form_total').value = `Listino Riservato su Misura`;
           document.getElementById('form_extras').value = extras.join(', ') || 'Nessuno';
           document.getElementById('form_convs').value = convs.join(', ') || 'Nessuno';
           document.getElementById('form_consenso').value = consensoStr;
@@ -2271,7 +2463,7 @@
             'Accept': 'application/json'
           },
           body: JSON.stringify({
-            _subject: `🎈 Nuova Richiesta Festa Paradiso Party - ${parentName} (${total} €)`,
+            _subject: `🎈 Nuova Richiesta Listino Paradiso Party - ${parentName}`,
             _template: 'table',
             _captcha: 'false',
             'Genitore Richiedente': parentName,
@@ -2280,7 +2472,7 @@
             'Festeggiato': kidFull,
             'Data e Turno': `${dateFormatted} (${APP_STATE.slotText})`,
             'Numero Bambini': `${APP_STATE.kids} bambini`,
-            'Totale Preventivo': `${total} € (+ IVA)`,
+            'Proposta Economica': 'Listino Riservato su Misura',
             'Extra Richiesti': extras.join(', ') || 'Nessuno',
             'Listini Convenzionati': convs.join(', ') || 'Nessuno',
             'Consenso Foto Video': consensoStr,
@@ -2318,7 +2510,7 @@
       document.getElementById('directModalParentName').textContent = parentName;
       document.getElementById('directModalKidName').textContent = kidName;
       document.getElementById('directModalDate').textContent = `${dateFormatted} (${APP_STATE.slotText})`;
-      document.getElementById('directModalPrice').textContent = `${total} € (+ IVA, ${f.name})`;
+      document.getElementById('directModalPrice').textContent = `Listino Riservato su Misura (${f.name})`;
       document.getElementById('directModalPhone').textContent = parentPhone;
 
       document.getElementById('directModal').classList.remove('hidden');
@@ -2353,7 +2545,7 @@
       bodyText += `Festeggiato: ${kidName} ${kidAge ? '(' + kidAge + ' anni)' : ''}\n`;
       bodyText += `Data e Turno: ${dateFormatted} (${APP_STATE.slotText})\n`;
       bodyText += `Numero Bambini: ${APP_STATE.kids} invitati\n`;
-      bodyText += `Preventivo Stimato: ${total} € (+ IVA)\n`;
+      bodyText += `Richiesta: Invio Listino Prezzi Riservato per il Pacchetto\n`;
       if (notes) bodyText += `Note / Allergie: ${notes}\n`;
       bodyText += `\nBuongiorno Diana, invio questa richiesta per verificare la disponibilità per questa data. Attendo vostro riscontro al recapito ${parentPhone}. Grazie!`;
 
@@ -2488,7 +2680,7 @@
                 <span class="text-[10px] text-slate-400 block">${dateStr}</span>
                 <h4 class="font-display font-extrabold text-sm text-slate-900">👩‍👦 ${b.parentName || 'Genitore'}</h4>
               </div>
-              <span class="font-extrabold text-xs text-emerald-700 bg-emerald-100 border border-emerald-200 px-2.5 py-0.5 rounded-full">${b.total} €</span>
+              <span class="font-extrabold text-xs text-amber-800 bg-amber-100 border border-amber-200 px-2.5 py-0.5 rounded-full">${b.total || 'Listino Riservato'}</span>
             </div>
 
             <div class="grid grid-cols-2 gap-2 text-[11px] text-slate-700 bg-white p-2.5 rounded-xl border border-slate-200">
