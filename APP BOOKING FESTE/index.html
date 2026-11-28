@@ -2834,7 +2834,9 @@
     }
 
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js').catch(console.error);
+      navigator.serviceWorker.register('./sw.js?v=3').then((reg) => {
+        reg.update();
+      }).catch(console.error);
     }
 
     window.addEventListener('beforeinstallprompt', (e) => {
@@ -2881,7 +2883,7 @@
     // Avvio iniziale (Seleziona la prima festa per default)
     window.onload = () => {
       initDatePicker();
-      selectFormat('noleggio', false);
+      selectFormat('baby', false);
 
       // Controllo visualizzazione Banner Privacy & Cookie Tecnico
       if (!localStorage.getItem('paradiso_privacy_accepted')) {

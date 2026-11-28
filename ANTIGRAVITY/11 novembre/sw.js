@@ -1,4 +1,4 @@
-const CACHE_NAME = 'area-feste-2027-v1';
+const CACHE_NAME = 'area-feste-2027-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -26,7 +26,23 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
+// NETWORK-FIRST per la navigazione: garantisce che le modifiche siano sempre visibili all'istante
 self.addEventListener('fetch', (event) => {
+  if (event.request.mode === 'navigate' || event.request.destination === 'document') {
+    event.respondWith(
+      fetch(event.request)
+        .then((response) => {
+          const responseClone = response.clone();
+          caches.open(CACHE_NAME).then((cache) => {
+            cache.put(event.request, responseClone);
+          });
+          return response;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {
       return cachedResponse || fetch(event.request);
