@@ -223,13 +223,13 @@
             Vuoi visitare l'Area Feste dal vivo?
           </h3>
           <p class="text-xs sm:text-sm text-white/95 leading-relaxed mb-4 max-w-lg">
-            Vieni a trovarci senza alcun impegno! Ti accoglieremo a <strong>Paradiso Party</strong> per mostrarti di persona il porticato, gli spazi interni e l'immenso parco verde, e risponderemo a ogni tua domanda per organizzare una festa perfetta.
+            Vieni a trovarci senza alcun impegno! Lo Staff ti accoglierà a <strong>Paradiso Party</strong> per mostrarti di persona lo spazioso porticato coperto, l'ampio parco verde recintato ad uso esclusivo e il comodo parcheggio interno (con spazio per motorini e fino a 16 posti auto), e risponderemo a ogni tua domanda per organizzare una festa perfetta.
           </p>
           <div class="flex flex-col sm:flex-row items-center gap-3">
             <button type="button" onclick="openVisitaModal()" class="w-full sm:w-auto bg-white hover:bg-amber-50 active:scale-95 text-slate-900 font-extrabold text-xs px-5 py-3.5 rounded-2xl shadow-lg flex items-center justify-center gap-2 transition">
               <span>📅 Fissa un Appuntamento per la Visita &rarr;</span>
             </button>
-            <span class="text-[11px] text-white/90 font-medium">✨ Diana e Stefano ti aspettano a braccia aperte!</span>
+            <span class="text-[11px] text-white/90 font-medium">✨ Lo Staff di Paradiso Party ti aspetta a braccia aperte!</span>
           </div>
         </div>
       </div>
@@ -239,24 +239,71 @@
         <div class="flex items-start gap-2.5">
           <span class="text-xl shrink-0">📩</span>
           <div>
-            <h4 class="font-display font-extrabold text-xs text-slate-900 uppercase tracking-wider mb-1">
-              Listini & Tariffe Riservate
-            </h4>
+            <div class="flex flex-wrap items-center gap-2 mb-1">
+              <h4 class="font-display font-extrabold text-xs text-slate-900 uppercase tracking-wider">
+                Listini & Tariffe Riservate
+              </h4>
+              <span class="bg-amber-100 text-amber-900 border border-amber-300 px-2 py-0.5 rounded-full text-[10px] font-extrabold">
+                Feste a partire da 370 €
+              </span>
+            </div>
             <p class="text-xs text-slate-700 leading-relaxed">
-              Le informazioni dettagliate e il listino prezzi riservato saranno inviate in risposta al pacchetto personalizzato richiesto tramite la seguente app. In questo modo riceverai una proposta su misura per la tua data e per le tue esigenze!
+              In via generale, le nostre proposte per feste ed eventi partono da <strong>370 €</strong>. Le informazioni dettagliate e il listino prezzi riservato per ciascun pacchetto personalizzato saranno inviate in risposta alla richiesta effettuata tramite l'app, per garantirti una proposta su misura per la tua data e per le tue esigenze!
             </p>
           </div>
         </div>
       </div>
 
       <div class="text-center mb-5">
+        <div class="inline-block bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-bold px-3 py-1 rounded-full mb-1.5 shadow-sm">
+          🎈 Pacchetti ed Eventi a partire da 370 €
+        </div>
         <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900">Scegli la Tua Variante</h2>
         <p class="text-xs text-slate-500">Seleziona l'esperienza desiderata e richiedi il preventivo personalizzato</p>
       </div>
 
       <div class="space-y-5 mb-6">
 
-        <!-- 0. SOLO NOLEGGIO STRUTTURA (PRIMA TIPOLOGIA) -->
+        <!-- 1. BABY AREA (PRIMA OPZIONE) -->
+        <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
+             id="card-baby" onclick="selectFormat('baby')">
+          <!-- Foto Copertina Baby Area -->
+          <div class="relative h-48 w-full overflow-hidden bg-slate-100 group">
+            <img src="cover-baby.jpg" alt="Festa Baby Area Soft con Gonfiabile Nemo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute top-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1 rounded-full text-xs font-extrabold text-orange-800 shadow flex items-center gap-1">
+              <span>🧸</span> Target 1 – 5 Anni
+            </div>
+            <div class="absolute top-3 right-3 bg-orange-500 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow">
+              Consigliatissima
+            </div>
+            <div class="absolute bottom-3 right-3 bg-amber-500 text-slate-950 px-3 py-1 rounded-2xl text-xs font-extrabold shadow-lg border border-amber-300 flex items-center gap-1">
+              <span>📩</span> Tariffa Riservata
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center justify-between mb-1.5">
+              <h3 class="font-display font-extrabold text-lg text-slate-900">Festa Baby Area Soft</h3>
+              <span class="text-xs text-orange-600 font-bold bg-orange-50 px-2 py-0.5 rounded-full border border-orange-200">Massima Tranquillità</span>
+            </div>
+            <p class="text-xs text-slate-600 mb-3.5 leading-relaxed">
+              Pensata su misura per i più piccini in totale sicurezza per i genitori. Spazioso porticato coperto per il buffet, area recintata direttamente sul prato verde, maxi scivolo gonfiabile Nemo, vasca con palline morbide e doppi scivoli, dondolini sagomati e comodo parcheggio interno (spazio per motorini e fino a 16 posti auto).
+            </p>
+            <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-700 mb-4">
+              <span class="bg-orange-50 text-orange-950 px-2.5 py-1 rounded-lg font-bold">🔒 Recinzione sul prato verde</span>
+              <span class="bg-orange-100 text-orange-900 px-2.5 py-1 rounded-lg font-bold">🐠 Maxi Scivolo Nemo</span>
+              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🔴 Vasca & Doppi Scivoli</span>
+              <span class="bg-slate-100 px-2.5 py-1 rounded-lg font-semibold">🅿️ Parcheggio Motorini & 16 Auto</span>
+              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🧸 Dondolini Baby</span>
+            </div>
+
+            <!-- Bottone Seleziona Pacchetto -->
+            <button type="button" onclick="event.stopPropagation(); selectFormatAndContinue('baby')" class="w-full py-3.5 px-4 rounded-2xl bg-orange-600 hover:bg-orange-700 active:scale-95 text-white font-extrabold text-xs shadow-md shadow-orange-600/25 flex items-center justify-center gap-2 transition">
+              <span>Configura Questo Pacchetto &rarr;</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. SOLO NOLEGGIO STRUTTURA -->
         <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
              id="card-noleggio" onclick="selectFormat('noleggio')">
           <!-- Foto Copertina Reale -->
@@ -281,7 +328,7 @@
               <span class="text-xs text-blue-600 font-bold bg-blue-50 px-2 py-0.5 rounded-full border border-blue-200">Spazio in Esclusiva</span>
             </div>
             <p class="text-xs text-slate-600 mb-3.5 leading-relaxed">
-              Noleggio in esclusiva dell'intera area per la tua festa: spazioso porticato coperto, accogliente sala interna per buffet e taglio torta, ampio parco verde recintato, tavoli e panche per il buffet, frigo e pulizia finale base inclusa. Massima libertà di portare il proprio rinfresco e animazione!
+              Noleggio in esclusiva dell'intera location per la tua festa: spazioso porticato coperto per buffet e taglio torta, ampio parco verde recintato, tavoli e panche per il rinfresco, frigo, pulizia finale base inclusa e comodo parcheggio interno (spazio per motorini e fino a 16 posti auto). Massima libertà di portare il proprio rinfresco e animazione!
             </p>
             
             <!-- Mini Galleria Anteprime Cliccabili -->
@@ -311,8 +358,9 @@
 
             <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-700 mb-4">
               <span class="bg-blue-50 text-blue-900 px-2.5 py-1 rounded-lg font-bold">🌳 Parco Verde Esclusivo</span>
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🏠 Porticato Coperto & Sala</span>
+              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🏠 Ampio Porticato Coperto</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🧊 Frigo & Tavoli Buffet</span>
+              <span class="bg-slate-100 px-2.5 py-1 rounded-lg font-semibold">🅿️ Parcheggio Motorini & 16 Auto</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🧹 Pulizie Base Incluse</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">⏱️ 4 Ore Riservate</span>
             </div>
@@ -324,7 +372,7 @@
           </div>
         </div>
 
-        <!-- 1. FESTA CON GIRO CON PONY -->
+        <!-- 3. FESTA CON GIRO CON PONY -->
         <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
              id="card-pony" onclick="selectFormat('pony')">
           <!-- Foto Copertina Pony -->
@@ -346,13 +394,13 @@
               <span class="text-xs text-amber-700 font-bold bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200">Novità Esclusiva</span>
             </div>
             <p class="text-xs text-slate-600 mb-3.5 leading-relaxed">
-              Un'emozione indimenticabile a contatto con la natura! Giro sul pony per tutti i bambini con operatore qualificato, battesimo della sella con attestato ricordo, momento coccole e carote con i pony, oltre all'uso esclusivo della nostra area e parco per 3 ore.
+              Un'emozione indimenticabile a contatto con la natura! Giro sul pony per tutti i bambini con operatore qualificato, battesimo della sella con attestato ricordo, momento coccole e carote con i pony, uso esclusivo del parco verde, porticato coperto e comodo parcheggio per motorini e 16 auto.
             </p>
             <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-700 mb-4">
               <span class="bg-amber-50 text-amber-900 px-2.5 py-1 rounded-lg font-bold">🐴 Giro Pony con Operatore</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🎖️ Battesimo della Sella</span>
+              <span class="bg-slate-100 px-2.5 py-1 rounded-lg font-semibold">🅿️ Parcheggio Motorini & 16 Auto</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🥕 Coccole & Carote</span>
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">📸 Foto Ricordo</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🕒 3 Ore Riservate</span>
             </div>
 
@@ -363,7 +411,7 @@
           </div>
         </div>
 
-        <!-- 2. FESTA CALCIO -->
+        <!-- 4. FESTA CALCIO -->
         <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
              id="card-calcetto" onclick="selectFormat('calcetto')">
           <!-- Foto Copertina Calcio -->
@@ -383,11 +431,12 @@
               <span class="text-xs text-emerald-600 font-bold bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">Pacchetto Completo</span>
             </div>
             <p class="text-xs text-slate-600 mb-3.5 leading-relaxed">
-              La vera festa per piccoli campioni! Campo vero in erba con spogliatoi e docce, spettacolare Arena Panna Cage per sfide 1vs1, arbitro dedicato per 3 ore, torneo a gironi con sfide e premiazioni finali.
+              La vera festa per piccoli campioni! Campo vero in erba con spogliatoi e docce, spettacolare Arena Panna Cage per sfide 1vs1, arbitro dedicato per 3 ore, torneo a gironi con sfide e premiazioni finali, porticato coperto e parcheggio dedicato per motorini e fino a 16 auto.
             </p>
             <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-700 mb-4">
               <span class="bg-emerald-50 text-emerald-900 px-2.5 py-1 rounded-lg font-bold">🏟️ Campo vero + Spogliatoi</span>
               <span class="bg-amber-100 text-amber-900 px-2.5 py-1 rounded-lg font-bold">🥅 Arena Panna Cage 1vs1</span>
+              <span class="bg-slate-100 px-2.5 py-1 rounded-lg font-semibold">🅿️ Parcheggio Motorini & 16 Auto</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">⏱️ Arbitro 3 ore</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🏆 Torneo & Premiazioni</span>
             </div>
@@ -399,7 +448,7 @@
           </div>
         </div>
 
-        <!-- 3. FLUO DISCO PARTY -->
+        <!-- 5. FLUO DISCO PARTY -->
         <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
              id="card-fluo" onclick="selectFormat('fluo')">
           <!-- Foto Copertina Fluo -->
@@ -419,52 +468,18 @@
               <span class="text-xs text-purple-600 font-bold bg-purple-50 px-2 py-0.5 rounded-full border border-purple-200">Super Scenografica</span>
             </div>
             <p class="text-xs text-slate-600 mb-3.5 leading-relaxed">
-              Luci, colori e gadget luminosi! Una festa privata stile discoteca con allestimento luce nera UV Wood, postazione trucca-viso fluo, starlight neon, animazione ritmica, glow games e ballo.
+              Luci, colori e gadget luminosi! Una festa privata stile discoteca con allestimento luce nera UV Wood, postazione trucca-viso fluo, starlight neon, animazione ritmica, glow games, ballo, porticato coperto e comodo parcheggio per motorini e 16 auto.
             </p>
             <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-700 mb-4">
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">💡 Allestimento LED UV Wood</span>
               <span class="bg-purple-100 text-purple-900 px-2.5 py-1 rounded-lg font-bold">✨ Kit Gadget Fluo</span>
+              <span class="bg-slate-100 px-2.5 py-1 rounded-lg font-semibold">🅿️ Parcheggio Motorini & 16 Auto</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🎮 Glow Games & Ballo</span>
               <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🕒 3 ore animate</span>
             </div>
 
             <!-- Bottone Seleziona Pacchetto -->
             <button type="button" onclick="event.stopPropagation(); selectFormatAndContinue('fluo')" class="w-full py-3.5 px-4 rounded-2xl bg-purple-600 hover:bg-purple-700 active:scale-95 text-white font-extrabold text-xs shadow-md shadow-purple-600/25 flex items-center justify-center gap-2 transition">
-              <span>Configura Questo Pacchetto &rarr;</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- 4. BABY AREA -->
-        <div class="format-card bg-white rounded-3xl border-2 border-slate-200 overflow-hidden cursor-pointer transition-all duration-200 custom-shadow hover:border-slate-300 hover:-translate-y-0.5"
-             id="card-baby" onclick="selectFormat('baby')">
-          <!-- Foto Copertina Baby Area -->
-          <div class="relative h-48 w-full overflow-hidden bg-slate-100 group">
-            <img src="cover-baby.jpg" alt="Festa Baby Area Soft con Gonfiabile Nemo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-            <div class="absolute top-3 left-3 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-extrabold text-orange-800 shadow">
-              🧸 Target 1 – 5 Anni
-            </div>
-            <div class="absolute bottom-3 right-3 bg-amber-500 text-slate-950 px-3 py-1 rounded-2xl text-xs font-extrabold shadow-lg border border-amber-300 flex items-center gap-1">
-              <span>📩</span> Tariffa Riservata
-            </div>
-          </div>
-          <div class="p-5">
-            <div class="flex items-center justify-between mb-1.5">
-              <h3 class="font-display font-extrabold text-lg text-slate-900">Festa Baby Area Soft</h3>
-              <span class="text-xs text-orange-600 font-bold bg-orange-50 px-2 py-0.5 rounded-full border border-orange-200">Massima Tranquillità</span>
-            </div>
-            <p class="text-xs text-slate-600 mb-3.5 leading-relaxed">
-              Pensata su misura per i più piccini in totale sicurezza per i genitori. Area recintata direttamente sul prato verde, maxi scivolo gonfiabile Nemo, vasca con palline morbide e doppi scivoli, e dondolini sagomati.
-            </p>
-            <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-700 mb-4">
-              <span class="bg-orange-50 text-orange-950 px-2.5 py-1 rounded-lg font-bold">🔒 Recinzione sul prato verde</span>
-              <span class="bg-orange-100 text-orange-900 px-2.5 py-1 rounded-lg font-bold">🐠 Maxi Scivolo Nemo</span>
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🔴 Vasca & Doppi Scivoli</span>
-              <span class="bg-slate-100 px-2.5 py-1 rounded-lg">🧸 Dondolini Baby</span>
-            </div>
-
-            <!-- Bottone Seleziona Pacchetto -->
-            <button type="button" onclick="event.stopPropagation(); selectFormatAndContinue('baby')" class="w-full py-3.5 px-4 rounded-2xl bg-orange-600 hover:bg-orange-700 active:scale-95 text-white font-extrabold text-xs shadow-md shadow-orange-600/25 flex items-center justify-center gap-2 transition">
               <span>Configura Questo Pacchetto &rarr;</span>
             </button>
           </div>
@@ -560,7 +575,7 @@
           <p class="text-[11px] text-slate-500 text-center sm:text-left">
             💡 <em>Hai un'occasione speciale da organizzare? Ti aiutiamo a studiare la soluzione perfetta!</em>
           </p>
-          <a href="https://wa.me/393386846195?text=Ciao%20Diana!%20Vorrei%20informazioni%20per%20organizzare%20un%20evento%20speciale%20a%20Paradiso%20Party%20(Comunione%20/%20Promessa%20/%20Gruppo)..." target="_blank" class="w-full sm:w-auto py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-extrabold text-xs rounded-xl shadow transition flex items-center justify-center gap-1.5 shrink-0">
+          <a href="https://wa.me/393386846195?text=Ciao!%20Vorrei%20informazioni%20allo%20Staff%20di%20Paradiso%20Party%20per%20organizzare%20un%20evento%20speciale%20(Comunione%20/%20Promessa%20/%20Gruppo)..." target="_blank" class="w-full sm:w-auto py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-extrabold text-xs rounded-xl shadow transition flex items-center justify-center gap-1.5 shrink-0">
             <span>💬 Chiedi Info per il Tuo Evento su WhatsApp &rarr;</span>
           </a>
         </div>
@@ -636,9 +651,23 @@
             <input type="text" class="w-full p-3 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" id="parentName" placeholder="Es. Mamma Elena o Papà Marco">
           </div>
           <div>
-            <label class="block text-[11px] font-semibold text-slate-600 mb-1">Numero di Cellulare (WhatsApp) *</label>
+            <label class="block text-[11px] font-semibold text-slate-600 mb-1" id="parentPhoneLabel">Numero di Cellulare (WhatsApp) *</label>
             <input type="tel" class="w-full p-3 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" id="parentPhone" placeholder="Es. 338 1234567">
           </div>
+        </div>
+
+        <!-- CAMPO INDIRIZZO EMAIL (OPZIONE AGGIUNTA) -->
+        <div class="mt-3 pt-3 border-t border-slate-100" id="parentEmailWrapper">
+          <label class="block text-[11px] font-semibold text-slate-600 mb-1" id="parentEmailLabel">
+            Indirizzo Email <span class="text-slate-400 font-normal">(facoltativo o alternativo al cellulare)</span>
+          </label>
+          <div class="relative">
+            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">✉️</span>
+            <input type="email" class="w-full pl-9 pr-3 py-2.5 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" id="parentEmail" placeholder="Es. tuaemail@esempio.com">
+          </div>
+          <p class="text-[10px] text-slate-400 mt-1" id="parentEmailHint">
+            Consigliato per ricevere il preventivo riservato anche via email o per richieste anonime.
+          </p>
         </div>
 
         <!-- OPZIONE ANONIMATO & MASSIMA DISCREZIONE (PUNTO 1) -->
@@ -651,7 +680,7 @@
                 <span class="text-[9px] bg-slate-200 text-slate-700 px-1.5 py-0.5 rounded font-bold">Privacy Top</span>
               </div>
               <p class="text-[11px] text-slate-500 leading-relaxed mt-0.5">
-                Preferisci non registrare i tuoi dati personali? Attiva questa opzione: riceverai la disponibilità e il listino direttamente su WhatsApp senza alcuna profilazione nei registri.
+                Preferisci non registrare i tuoi dati personali? Attiva questa opzione: puoi inserire anche <strong>solo la tua Email</strong> (oppure solo il numero WhatsApp) per ricevere la disponibilità e il listino senza alcuna profilazione nei registri.
               </p>
             </div>
           </div>
@@ -660,7 +689,7 @@
             <span class="slider"></span>
           </label>
         </div>
-        <p class="text-[10px] text-slate-400 mt-2">⏱️ Ti risponderemo a questo numero su WhatsApp entro 48 ore per confermare la disponibilità e inviare il listino.</p>
+        <p class="text-[10px] text-slate-400 mt-2" id="recapitoTimingHint">⏱️ Lo Staff di Paradiso Party ti risponderà entro 48 ore tramite WhatsApp o Email per confermare la disponibilità e inviare il listino.</p>
       </div>
 
       <!-- 1. FESTEGGIATO -->
@@ -917,12 +946,12 @@
               Listino Prezzi Riservato
             </div>
             <div class="text-[11px] text-amber-300 font-bold uppercase tracking-wider">
-              Offerta Personalizzata Inviata su Misura
+              Feste a partire da 370 € • Offerta Personalizzata su Misura
             </div>
           </div>
         </div>
         <div class="text-xs text-slate-300 mb-4 pb-4 border-b border-slate-800 leading-relaxed">
-          Le informazioni sui prezzi e il listino dettagliato saranno inviati in risposta al pacchetto personalizzato richiesto tramite la seguente app.
+          In via generale le nostre feste partono da <strong>370 €</strong>. Le informazioni sui prezzi e il listino dettagliato saranno inviati in risposta al pacchetto personalizzato richiesto tramite la seguente app.
         </div>
 
         <div class="space-y-2.5 text-xs text-slate-300">
@@ -1026,7 +1055,7 @@
               <span class="text-blue-600 font-extrabold">🔹 4.</span> Parcheggio
             </div>
             <p class="text-[11px] text-slate-600">
-              Disponibilità fino a <strong>17 posti auto</strong>. Paradiso Party non è responsabile per eventuali danni ai veicoli.
+              Disponibilità di comodo parcheggio interno: spazio dedicato per motorini e fino a <strong>16 posti auto</strong>. Paradiso Party non è responsabile per eventuali danni ai veicoli.
             </p>
           </div>
 
@@ -1108,7 +1137,7 @@
       </div>
 
       <div class="bg-emerald-50 border-l-4 border-emerald-600 p-4 rounded-r-2xl text-xs text-emerald-950 mb-6 leading-relaxed">
-        <strong>💡 Come funziona:</strong> Premendo il pulsante verde si aprirà direttamente la chat WhatsApp con <strong>Diana di Paradiso Party (+39 338 684 6195)</strong> con il riepilogo del preventivo già compilato. Ti basterà premere "Invia" su WhatsApp per inoltrare la richiesta e ricevere conferma della disponibilità entro 48 ore!
+        <strong>💡 Come funziona:</strong> Premendo il pulsante verde si aprirà direttamente la chat WhatsApp con <strong>lo Staff di Paradiso Party (+39 338 684 6195)</strong> con il riepilogo del preventivo già compilato. Ti basterà premere "Invia" su WhatsApp per inoltrare la richiesta e ricevere conferma della disponibilità entro 48 ore!
       </div>
     </section>
 
@@ -1154,7 +1183,7 @@
       </div>
 
       <div class="text-[10px] text-slate-500 pt-2 leading-relaxed border-t border-slate-800/60">
-        <strong>Titolare del Trattamento Dati:</strong> Paradiso Party • Responsabile: Diana di Paradiso Party<br>
+        <strong>Titolare del Trattamento Dati:</strong> Paradiso Party • Responsabile: Staff di Paradiso Party<br>
         <strong>Email Ufficiale:</strong> <a href="mailto:fedeldiana@gmail.com" class="text-sky-400 underline">fedeldiana@gmail.com</a> • <strong>WhatsApp/Tel:</strong> +39 338 684 6195<br>
         Trattamento dei dati personali conforme al <strong>Regolamento UE 2016/679 (GDPR)</strong>, al <strong>D.Lgs. 196/2003</strong> e alle Linee Guida del Garante Privacy per la tutela dei minori.<br>
         Struttura, parco giochi e attrazioni conformi alle norme vigenti di sicurezza, igiene e prevenzione infortuni.<br>
@@ -1222,7 +1251,7 @@
       <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3 text-[11px] text-emerald-900 text-left mb-4 leading-relaxed flex items-start gap-2">
         <span class="text-base shrink-0">📧</span>
         <div>
-          <strong>Email inviata a fedeldiana@gmail.com:</strong> I dettagli del preventivo e il tuo recapito sono stati inoltrati alla direzione di Paradiso Party. Diana controllerà il calendario e ti contatterà al tuo numero cellulare entro 48 ore su WhatsApp!
+          <strong>Richiesta Registrata:</strong> I dettagli del preventivo e il tuo recapito sono stati inoltrati alla direzione di Paradiso Party. Lo Staff controllerà il calendario e ti contatterà al tuo recapito (WhatsApp o Email) entro 48 ore!
         </div>
       </div>
 
@@ -1261,7 +1290,7 @@
       </div>
 
       <p class="text-xs text-slate-600 mb-4 leading-relaxed">
-        Scegli quando venire a trovarci a <strong>Paradiso Party</strong>. Ti mostreremo la sala interna, il porticato, il parco giochi e ti daremo tutte le informazioni per organizzare una festa perfetta!
+        Scegli quando venire a trovarci a <strong>Paradiso Party</strong>. Lo Staff ti mostrerà lo spazioso porticato coperto, il parco verde recintato, il parcheggio con spazio per motorini e 16 auto, e ti darà tutte le informazioni per organizzare una festa perfetta!
       </p>
 
       <div class="space-y-3 mb-5">
@@ -1271,7 +1300,7 @@
         </div>
 
         <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">📞 Il tuo Telefono:</label>
+          <label class="block text-xs font-bold text-slate-700 mb-1">📞 Il tuo Telefono o WhatsApp:</label>
           <input type="tel" id="visitaTelefono" placeholder="Es. 333 1234567" class="w-full p-2.5 border rounded-xl text-xs font-semibold focus:ring-2 focus:ring-orange-500 focus:outline-none">
         </div>
 
@@ -1293,12 +1322,12 @@
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">🎈 Format a cui saresti interessato (opzionale):</label>
           <select id="visitaFormat" class="w-full p-2.5 border rounded-xl text-xs font-semibold bg-white focus:ring-2 focus:ring-orange-500 focus:outline-none">
-            <option value="Non ho ancora deciso, vorrei prima vedere">Non ho ancora deciso, vorrei prima vedere gli spazi</option>
+            <option value="Non ho ancora deciso, vorrei prima vedere gli spazi">Non ho ancora deciso, vorrei prima vedere gli spazi</option>
+            <option value="Festa Baby Area Soft">🧸 Festa Baby Area Soft (con Gonfiabile Nemo)</option>
             <option value="Solo Noleggio Struttura">🏡 Solo Noleggio Struttura</option>
             <option value="Festa con Giro con Pony">🐴 Festa con Giro con Pony</option>
             <option value="Festa Calcio">⚽ Festa Calcio (Campo + Arena Panna Cage)</option>
             <option value="Festa Fluo Disco Party">🌈 Festa Fluo Disco Party</option>
-            <option value="Festa Baby Area Soft">🧸 Festa Baby Area Soft (con Gonfiabile Nemo)</option>
           </select>
         </div>
       </div>
@@ -1460,7 +1489,7 @@
             <span>🏛️</span> 1. Titolare del Trattamento & Contatti
           </h4>
           <p class="text-[11px] text-slate-600">
-            Il Titolare del Trattamento è <strong>Paradiso Party • Area Feste</strong> (Referente: Diana di Paradiso Party).<br>
+            Il Titolare del Trattamento è <strong>Paradiso Party • Area Feste</strong> (Referente: Staff di Paradiso Party).<br>
             Per qualsiasi chiarimento o esercizio dei diritti di riservatezza, puoi contattare direttamente il Titolare via email a <a href="mailto:fedeldiana@gmail.com" class="text-blue-600 font-bold underline">fedeldiana@gmail.com</a> oppure via WhatsApp o telefono al numero: <strong>+39 338 684 6195</strong>.
           </p>
         </div>
@@ -1525,7 +1554,7 @@
 
         <div class="p-3 bg-emerald-50 border border-emerald-200 rounded-2xl text-[11px] text-emerald-900 font-semibold flex items-center gap-2">
           <span>✅</span>
-          <span>Per esercitare i tuoi diritti basta un semplice messaggio WhatsApp o una chiamata a Diana di Paradiso Party (+39 338 684 6195). Riscontro garantito entro 48 ore.</span>
+          <span>Per esercitare i tuoi diritti basta un semplice messaggio WhatsApp o una chiamata allo Staff di Paradiso Party (+39 338 684 6195). Riscontro garantito entro 48 ore.</span>
         </div>
 
       </div>
@@ -1696,7 +1725,7 @@
           <span class="text-2xl">📋</span>
           <div>
             <h3 class="font-display font-extrabold text-base text-slate-900">Registro Richieste Ricevute</h3>
-            <p class="text-[11px] text-slate-500">Pannello Diana • Storico richieste inviate dalle mamme tramite il sito</p>
+            <p class="text-[11px] text-slate-500">Pannello Direzione • Storico richieste inviate tramite il sito</p>
           </div>
         </div>
         <button type="button" onclick="closeRegistroModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-500 hover:text-slate-800 font-bold transition">✕</button>
@@ -1729,6 +1758,7 @@
     <input type="hidden" name="_captcha" value="false">
     <input type="hidden" name="Genitore_Richiedente" id="form_parent" value="">
     <input type="hidden" name="Cellulare_WhatsApp" id="form_phone" value="">
+    <input type="hidden" name="Email_Riscontro" id="form_email" value="">
     <input type="hidden" name="Pacchetto_Festa" id="form_format" value="">
     <input type="hidden" name="Festeggiato_e_Eta" id="form_kid" value="">
     <input type="hidden" name="Data_e_Turno" id="form_date" value="">
@@ -1752,7 +1782,7 @@
       { src: 'foto/5F4A5129.jpg', title: 'Porticato e Tavoli Buffet', caption: 'Tavoli e panche pronti per il rinfresco, protetti in ogni stagione' },
       { src: 'foto/5F4A5131.jpg', title: 'Area Festeggiamenti & Giochi', caption: 'Spazio confortevole e pulito per il taglio torta e i giochi di gruppo' },
       { src: 'foto/5F4A5133.jpg', title: 'Tavoli Buffet Allestiti', caption: 'Piano d\'appoggio spazioso per dolci, salati, bibite e regali' },
-      { src: 'foto/5F4A5137.jpg', title: 'Sala Feste Interna & Porticato Coperto', caption: 'Spazio coperto e confortevole per allestire il buffet e festeggiare in tranquillità' },
+      { src: 'foto/5F4A5137.jpg', title: 'Porticato Coperto & Area Buffet', caption: 'Spazio coperto e confortevole per allestire il buffet e festeggiare in tranquillità' },
       { src: 'foto/5J7B1238.jpg', title: 'Ingresso & Spazio Verde', caption: 'Accesso comodo e riservato con verde curato e massima privacy' }
     ];
     let curGalleryIdx = 0;
@@ -1812,6 +1842,11 @@
 
     // DATI FORMAT (5 VARIANTI COMPLETE)
     const FORMATS = {
+      baby: {
+        name: '🧸 Festa Baby Area Soft',
+        target: '1 – 5 Anni',
+        basePrice: 600
+      },
       noleggio: {
         name: '🏡 Solo Noleggio Struttura',
         target: 'Tutte le Età • 0 – 99 Anni',
@@ -1831,11 +1866,6 @@
         name: '🌈 Festa Fluo Disco Party',
         target: '7 – 11 Anni',
         basePrice: 570
-      },
-      baby: {
-        name: '🧸 Festa Baby Area Soft',
-        target: '1 – 5 Anni',
-        basePrice: 600
       }
     };
 
@@ -2038,7 +2068,7 @@
       }
 
       let msg = `*RICHIESTA VISITA AREA FESTE - PARADISO PARTY*\n\n`;
-      msg += `👋 Buongiorno Diana di Paradiso Party! Vorrei venire a visitare la struttura di persona prima di prenotare:\n\n`;
+      msg += `👋 Buongiorno Staff di Paradiso Party! Vorrei venire a visitare la struttura di persona prima di prenotare:\n\n`;
       msg += `👤 *Nome genitore:* ${nome}\n`;
       if (telefono) msg += `📞 *Telefono di contatto:* ${telefono}\n`;
       msg += `📅 *Giorno desiderato:* ${dateFormatted}\n`;
@@ -2198,12 +2228,19 @@
       const isAnon = document.getElementById('anonimoToggle')?.checked;
       const nameInput = document.getElementById('parentName');
       const nameLabel = document.getElementById('parentNameLabel');
+      const phoneLabel = document.getElementById('parentPhoneLabel');
+      const emailLabel = document.getElementById('parentEmailLabel');
+      const emailHint = document.getElementById('parentEmailHint');
       const recapitiBadge = document.getElementById('recapitiBadge');
+
       if (isAnon) {
         if (!nameInput.value || nameInput.value.trim() === '') {
           nameInput.value = 'Genitore (Richiesta Riservata)';
         }
         if (nameLabel) nameLabel.textContent = 'Nome di Riferimento (o di Fantasia)';
+        if (phoneLabel) phoneLabel.textContent = 'Cellulare WhatsApp (opzionale se lasci l\'Email)';
+        if (emailLabel) emailLabel.innerHTML = 'Indirizzo Email <span class="text-emerald-600 font-bold">(puoi indicare solo questo)</span>';
+        if (emailHint) emailHint.textContent = '🕶️ In modalità anonima puoi inserire anche solo la tua email per ricevere il listino senza fornire il numero di cellulare.';
         if (recapitiBadge) {
           recapitiBadge.textContent = '🕶️ Modalità Anonima Attiva';
           recapitiBadge.className = 'text-[10px] font-bold text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full';
@@ -2213,6 +2250,9 @@
           nameInput.value = '';
         }
         if (nameLabel) nameLabel.textContent = 'Nome e Cognome *';
+        if (phoneLabel) phoneLabel.textContent = 'Numero di Cellulare (WhatsApp) *';
+        if (emailLabel) emailLabel.innerHTML = 'Indirizzo Email <span class="text-slate-400 font-normal">(facoltativo o alternativo al cellulare)</span>';
+        if (emailHint) emailHint.textContent = 'Consigliato per ricevere il preventivo riservato anche via email o per richieste anonime.';
         if (recapitiBadge) {
           recapitiBadge.textContent = 'Dati Riservati';
           recapitiBadge.className = 'text-[10px] text-slate-500 font-semibold';
@@ -2226,6 +2266,7 @@
       const rawParentName = document.getElementById('parentName')?.value.trim() || '';
       const parentName = isAnon ? (rawParentName || 'Genitore (Modalità Riservata)') : rawParentName;
       const parentPhone = document.getElementById('parentPhone')?.value.trim() || '';
+      const parentEmail = document.getElementById('parentEmail')?.value.trim() || '';
       const kidName = document.getElementById('kidName').value.trim() || 'Da comunicare';
       const kidAge = document.getElementById('kidAge').value;
 
@@ -2236,7 +2277,15 @@
       }
 
       document.getElementById('sum-format-title').textContent = f.name;
-      document.getElementById('sum-parent').textContent = parentName ? `${parentName} ${parentPhone ? '(' + parentPhone + ')' : ''}` : 'Non specificato';
+
+      let recapitoTxt = parentName || 'Non specificato';
+      const recapitiArr = [];
+      if (parentPhone) recapitiArr.push(`📞 ${parentPhone}`);
+      if (parentEmail) recapitiArr.push(`✉️ ${parentEmail}`);
+      if (recapitiArr.length > 0) {
+        recapitoTxt += ` (${recapitiArr.join(' • ')})`;
+      }
+      document.getElementById('sum-parent').textContent = recapitoTxt;
       document.getElementById('sum-kid').textContent = kidName + (kidAge ? ' (' + kidAge + ' anni)' : '');
       document.getElementById('sum-datetime').textContent = `${dateFormatted} • ${APP_STATE.slotText}`;
       document.getElementById('sum-kids').textContent = APP_STATE.kids + ' bambini';
@@ -2279,23 +2328,24 @@
       const rawParentName = document.getElementById('parentName')?.value.trim() || '';
       const parentName = isAnon ? (rawParentName || 'Genitore (Modalità Riservata / Anonima)') : rawParentName;
       const parentPhone = document.getElementById('parentPhone')?.value.trim() || '';
+      const parentEmail = document.getElementById('parentEmail')?.value.trim() || '';
       const kidName = document.getElementById('kidName').value.trim() || 'Da concordare';
       const kidAge = document.getElementById('kidAge').value;
       const notes = document.getElementById('partyNotes').value.trim();
       const consensoStr = APP_STATE.consensoFotoVideo ? 'Autorizzato ✅' : 'Non autorizzato ❌';
 
-      if (!isAnon && (!parentName || !parentPhone)) {
-        alert("Per favore inserisci il tuo Nome e il tuo Numero di Cellulare per ricevere la conferma del listino entro 48 ore!");
+      if (!isAnon && (!parentName || (!parentPhone && !parentEmail))) {
+        alert("Per favore inserisci il tuo Nome e almeno un recapito (Cellulare WhatsApp o Email) per ricevere la risposta entro 48 ore!");
         goToStep(1);
         const pField = !parentName ? document.getElementById('parentName') : document.getElementById('parentPhone');
         pField?.focus();
         return;
       }
 
-      if (isAnon && !parentPhone) {
-        alert("Anche in modalità anonima, ti chiediamo il numero di cellulare per poterti rispondere su WhatsApp con il listino riservato!");
+      if (isAnon && !parentPhone && !parentEmail) {
+        alert("In modalità riservata/anonima ti chiediamo di indicare almeno un recapito (Cellulare WhatsApp o Indirizzo Email) per poterti inviare il listino prezzi riservato!");
         goToStep(1);
-        document.getElementById('parentPhone')?.focus();
+        document.getElementById('parentEmail')?.focus();
         return;
       }
 
@@ -2334,7 +2384,12 @@
         msg += `🕶️ *Modalità Richiesta:* Riservata / Anonima (Nessuna profilazione)\n`;
       }
       msg += `👩‍👦 *Genitore Richiedente:* ${parentName}\n`;
-      msg += `📞 *Recapito WhatsApp:* ${parentPhone}\n`;
+      if (parentPhone) {
+        msg += `📞 *Recapito WhatsApp:* ${parentPhone}\n`;
+      }
+      if (parentEmail) {
+        msg += `✉️ *Email per Riscontro:* ${parentEmail}\n`;
+      }
       msg += `📦 *Pacchetto d'Interesse:* ${f.name}\n`;
       msg += `🎂 *Festeggiato:* ${kidName}${kidAge ? ' (' + kidAge + ' anni)' : ''}\n`;
       msg += `📅 *Data Desiderata:* ${dateFormatted}\n`;
@@ -2347,7 +2402,7 @@
       msg += `📩 *RICHIESTA: Invio Listino Prezzi Riservato e Verifica Disponibilità*\n`;
       msg += `📜 *Regolamento Feste:* Letto e Accettato ✅\n`;
       msg += `🔒 *Privacy & Trattamento Dati:* Presa Visione ✅\n\n`;
-      msg += `Buongiorno Diana e Stefano! Ho configurato la mia festa sull'App di Paradiso Party. Vorrei verificare la disponibilità per questa data e ricevere il vostro listino prezzi riservato per il pacchetto selezionato ed eventuali convenzioni. Attendo vostro riscontro al numero ${parentPhone}. Grazie mille!`;
+      msg += `Buongiorno Staff di Paradiso Party! Ho configurato la mia festa sull'App di Paradiso Party. Vorrei verificare la disponibilità per questa data e ricevere il vostro listino prezzi riservato per il pacchetto selezionato ed eventuali convenzioni. Attendo vostro riscontro al recapito ${parentPhone || parentEmail}. Grazie mille!`;
 
       // Salva la richiesta nel Registro interno dell'App (se non anonimo o come anonimo)
       try {
@@ -2355,7 +2410,8 @@
         bookings.push({
           timestamp: new Date().toISOString(),
           parentName: isAnon ? 'Genitore (Anonimo)' : parentName,
-          parentPhone: isAnon ? 'Riservato' : parentPhone,
+          parentPhone: isAnon ? (parentPhone ? 'Riservato' : 'Solo Email') : (parentPhone || 'Solo Email'),
+          parentEmail: parentEmail || '',
           kidName: `${kidName} ${kidAge ? '(' + kidAge + ' anni)' : ''}`,
           format: f.name,
           date: dateFormatted,
@@ -2383,20 +2439,21 @@
       const rawParentName = document.getElementById('parentName')?.value.trim() || '';
       const parentName = isAnon ? (rawParentName || 'Genitore (Modalità Riservata / Anonima)') : rawParentName;
       const parentPhone = document.getElementById('parentPhone')?.value.trim() || '';
+      const parentEmail = document.getElementById('parentEmail')?.value.trim() || '';
       const kidName = document.getElementById('kidName').value.trim() || 'Da concordare';
 
-      if (!isAnon && (!parentName || !parentPhone)) {
-        alert("Per favore inserisci il tuo Nome e il tuo Numero di Cellulare per ricevere la conferma del listino entro 48 ore!");
+      if (!isAnon && (!parentName || (!parentPhone && !parentEmail))) {
+        alert("Per favore inserisci il tuo Nome e almeno un recapito (Cellulare o Email) per ricevere la conferma del listino entro 48 ore!");
         goToStep(1);
         const pField = !parentName ? document.getElementById('parentName') : document.getElementById('parentPhone');
         pField?.focus();
         return;
       }
 
-      if (isAnon && !parentPhone) {
-        alert("Anche in modalità anonima, ti chiediamo il numero di cellulare per poterti rispondere su WhatsApp con il listino riservato!");
+      if (isAnon && !parentPhone && !parentEmail) {
+        alert("Anche in modalità riservata/anonima, per favore inserisci almeno un recapito (Cellulare WhatsApp o Indirizzo Email) per permetterci di inviarti il preventivo riservato!");
         goToStep(1);
-        document.getElementById('parentPhone')?.focus();
+        document.getElementById('parentEmail')?.focus();
         return;
       }
 
@@ -2441,7 +2498,8 @@
         if (fSub) {
           fSub.value = `🎈 Nuova Richiesta Listino Paradiso Party - ${parentName}`;
           document.getElementById('form_parent').value = parentName;
-          document.getElementById('form_phone').value = parentPhone;
+          document.getElementById('form_phone').value = parentPhone || 'Solo Email';
+          if (document.getElementById('form_email')) document.getElementById('form_email').value = parentEmail;
           document.getElementById('form_format').value = f.name;
           document.getElementById('form_kid').value = kidFull;
           document.getElementById('form_date').value = `${dateFormatted} (${APP_STATE.slotText})`;
@@ -2467,7 +2525,8 @@
             _template: 'table',
             _captcha: 'false',
             'Genitore Richiedente': parentName,
-            'Cellulare WhatsApp': parentPhone,
+            'Cellulare WhatsApp': parentPhone || 'Non specificato',
+            'Email per Riscontro': parentEmail || 'Non specificata',
             'Format Festa': f.name,
             'Festeggiato': kidFull,
             'Data e Turno': `${dateFormatted} (${APP_STATE.slotText})`,
@@ -2490,13 +2549,14 @@
         bookings.push({
           timestamp: new Date().toISOString(),
           parentName,
-          parentPhone,
+          parentPhone: parentPhone || 'Solo Email',
+          parentEmail: parentEmail || '',
           kidName,
           format: f.name,
           date: dateFormatted,
           slot: APP_STATE.slotText,
           kids: APP_STATE.kids,
-          total: total,
+          total: 'Listino Riservato',
           notes: document.getElementById('partyNotes')?.value.trim() || '',
           consensoFoto: APP_STATE.consensoFotoVideo,
           regolamentoAccettato: true,
@@ -2507,11 +2567,13 @@
         console.error('LocalStorage save error:', e);
       }
 
+      const recapitoDisplay = [parentPhone ? `📞 ${parentPhone}` : '', parentEmail ? `✉️ ${parentEmail}` : ''].filter(Boolean).join(' • ') || 'Recapito Riservato';
+
       document.getElementById('directModalParentName').textContent = parentName;
       document.getElementById('directModalKidName').textContent = kidName;
       document.getElementById('directModalDate').textContent = `${dateFormatted} (${APP_STATE.slotText})`;
       document.getElementById('directModalPrice').textContent = `Listino Riservato su Misura (${f.name})`;
-      document.getElementById('directModalPhone').textContent = parentPhone;
+      document.getElementById('directModalPhone').textContent = recapitoDisplay;
 
       document.getElementById('directModal').classList.remove('hidden');
       document.getElementById('directModal').classList.add('flex');
@@ -2524,9 +2586,9 @@
 
     function openDirectEmailClient() {
       const f = FORMATS[APP_STATE.format];
-      const total = calculateTotal();
       const parentName = document.getElementById('parentName')?.value.trim() || 'Genitore';
       const parentPhone = document.getElementById('parentPhone')?.value.trim() || '';
+      const parentEmail = document.getElementById('parentEmail')?.value.trim() || '';
       const kidName = document.getElementById('kidName').value.trim() || 'Da concordare';
       const kidAge = document.getElementById('kidAge').value;
       const notes = document.getElementById('partyNotes').value.trim();
@@ -2540,14 +2602,19 @@
       const subject = encodeURIComponent(`Richiesta Preventivo Festa Paradiso Party - ${parentName}`);
       let bodyText = `RICHIESTA PREVENTIVO FESTA - PARADISO PARTY\n\n`;
       bodyText += `Genitore Richiedente: ${parentName}\n`;
-      bodyText += `Cellulare WhatsApp: ${parentPhone}\n`;
+      if (parentPhone) bodyText += `Cellulare WhatsApp: ${parentPhone}\n`;
+      if (parentEmail) bodyText += `Email per Riscontro: ${parentEmail}\n`;
       bodyText += `Pacchetto Scelto: ${f.name}\n`;
       bodyText += `Festeggiato: ${kidName} ${kidAge ? '(' + kidAge + ' anni)' : ''}\n`;
       bodyText += `Data e Turno: ${dateFormatted} (${APP_STATE.slotText})\n`;
       bodyText += `Numero Bambini: ${APP_STATE.kids} invitati\n`;
       bodyText += `Richiesta: Invio Listino Prezzi Riservato per il Pacchetto\n`;
       if (notes) bodyText += `Note / Allergie: ${notes}\n`;
-      bodyText += `\nBuongiorno Diana, invio questa richiesta per verificare la disponibilità per questa data. Attendo vostro riscontro al recapito ${parentPhone}. Grazie!`;
+      bodyText += `\nBuongiorno Staff di Paradiso Party, invio questa richiesta per verificare la disponibilità per questa data. Attendo vostro riscontro al recapito ${parentPhone || parentEmail}. Grazie!`;
+
+      const mailtoUrl = `mailto:fedeldiana@gmail.com?subject=${subject}&body=${encodeURIComponent(bodyText)}`;
+      window.location.href = mailtoUrl;
+    }
 
       const mailtoUrl = `mailto:fedeldiana@gmail.com?subject=${subject}&body=${encodeURIComponent(bodyText)}`;
       window.location.href = mailtoUrl;
@@ -2696,7 +2763,7 @@
               <a href="tel:${b.parentPhone}" class="flex-1 py-2 px-3 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs rounded-xl flex items-center justify-center gap-1.5 transition">
                 <span>📞 Chiama</span> <span class="text-[10px] font-normal">(${b.parentPhone})</span>
               </a>
-              <a href="https://wa.me/39${cleanPhone}?text=${encodeURIComponent('Ciao ' + b.parentName + ', sono Diana di Paradiso Party! Ho preso in carico la tua richiesta per la festa del ' + b.date + '. Ti confermo che...')}" target="_blank" class="flex-1 py-2 px-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl flex items-center justify-center gap-1.5 transition">
+              <a href="https://wa.me/39${cleanPhone}?text=${encodeURIComponent('Ciao ' + b.parentName + ', siamo lo Staff di Paradiso Party! Abbiamo preso in carico la tua richiesta per la festa del ' + b.date + '. Ti confermiamo che...')}" target="_blank" class="flex-1 py-2 px-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs rounded-xl flex items-center justify-center gap-1.5 transition">
                 <span>📲 Rispondi su WhatsApp</span>
               </a>
             </div>
